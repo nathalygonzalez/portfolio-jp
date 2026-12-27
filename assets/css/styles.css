@@ -80,7 +80,7 @@ em { font-style: italic; color: var(--accent); }
 .chip-a { left: -34px; bottom: 44px; }
 .chip-b { right: -22px; top: 30px; animation-delay: -3s; }
 @keyframes float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -9px; } }
-.hero-stats { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px 30px; margin-top: 18px; padding-top: 24px; border-top: 1px solid var(--line); animation: rise .8s cubic-bezier(.2, .7, .2, 1) .6s both; }
+.hero-stats { grid-column: 1 / -1; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px 30px; margin-top: 18px; padding-top: 24px; border-top: 1px solid var(--line); animation: rise .8s cubic-bezier(.2, .7, .2, 1) .6s both; }
 .hstat b { display: block; font-family: var(--serif); font-size: 2rem; font-weight: 600; line-height: 1.1; color: var(--ink); }
 .hstat span { display: block; margin-top: 2px; font-size: .82rem; color: var(--muted); line-height: 1.35; }
 
@@ -217,7 +217,7 @@ em { font-style: italic; color: var(--accent); }
 @media (max-width: 640px) {
   .section { padding: 60px 0; }
   .skills, .certs { grid-template-columns: 1fr; }
-  .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 18px 24px; }
+  .hero-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 24px; }
   .end-actions .btn { width: 100%; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) {
