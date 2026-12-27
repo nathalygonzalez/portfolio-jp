@@ -76,7 +76,7 @@ if (!reduceMotion) {
   document.querySelectorAll('[data-count]').forEach((c) => countObs.observe(c));
 
   // Aparición al hacer scroll. El estado oculto lo pone JS: si el script falla, el contenido se ve igual.
-  const items = document.querySelectorAll('.case, .step, .diagram, .stat, .skill, .tl-item, .cert, .end');
+  const items = document.querySelectorAll('.case, .step, .diagram, .skill, .tl-item, .cert, .end');
   const reveal = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
       if (!e.isIntersecting) return;
