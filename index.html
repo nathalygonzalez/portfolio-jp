@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Juan Pedro González Barrios — Senior Solutions Architect AWS, líder de preventa y GenAI. Migraciones cloud, gobernanza multi-cuenta e IA generativa." />
   <title>Juan Pedro González | Senior Solutions Architect AWS</title>
-  <meta name="theme-color" content="#0a1020" />
+  <meta name="theme-color" content="#0b0d0c" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_ES" />
   <meta property="og:title" content="Juan Pedro González | Senior Solutions Architect AWS" />
@@ -22,295 +22,243 @@
 <body>
 
   <a class="skip" href="#contenido">Saltar al contenido</a>
-
-  <!-- ===== NAV ===== -->
   <div class="progress" id="progress" aria-hidden="true"></div>
 
-  <header class="nav" id="nav">
-    <div class="wrap nav-inner">
-      <a href="#inicio" class="logo" aria-label="Inicio">JP<span>.</span></a>
+  <!-- Barra superior (solo móvil) -->
+  <div class="topbar">
+    <a href="#perfil" class="topbar-logo" aria-label="Inicio">JP<span>.</span></a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="side">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="layout">
+
+    <!-- ===== BARRA LATERAL ===== -->
+    <aside class="side" id="side">
+      <div class="side-top">
+        <img class="side-photo" src="assets/img/photo.jpg" alt="Juan Pedro González Barrios" width="800" height="800" fetchpriority="high" decoding="async" />
+        <h1 class="side-name">Juan Pedro<br />González Barrios</h1>
+        <p class="side-role">Senior Solutions Architect<br />AWS Pre-Sales &amp; GenAI Lead</p>
+      </div>
+
       <nav aria-label="Principal">
-        <ul class="nav-links" id="nav-links">
-          <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#sobre-mi">Sobre mí</a></li>
-          <li><a href="#impacto">Impacto</a></li>
+        <ul class="side-nav" id="side-nav">
+          <li><a href="#perfil">Perfil</a></li>
           <li><a href="#experiencia">Experiencia</a></li>
           <li><a href="#competencias">Competencias</a></li>
           <li><a href="#certificaciones">Certificaciones</a></li>
-          <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+          <li><a href="#contacto">Contacto</a></li>
         </ul>
       </nav>
-      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
 
-  <main id="contenido">
-
-    <!-- ===== HERO ===== -->
-    <section class="hero" id="inicio">
-      <div class="wrap hero-inner">
-        <div class="hero-text">
-          <p class="eyebrow"><i class="fa-brands fa-aws"></i> AWS · Preventa · GenAI</p>
-          <h1>Juan Pedro <em>González Barrios</em></h1>
-          <p class="hero-role">Senior Solutions Architect · AWS Pre-Sales &amp; GenAI Lead</p>
-          <p class="hero-desc">
-            Diseño arquitecturas AWS para empresas del sector bursátil, bancario, asegurador y de consumo masivo.
-            Acompaño el ciclo completo: desde la preventa y el caso de negocio hasta la migración
-            y la adopción de <strong>IA generativa</strong>.
-          </p>
-          <div class="hero-actions">
-            <a href="#contacto" class="btn btn-solid"><i class="fa-solid fa-paper-plane"></i> Hablemos</a>
-            <a href="#experiencia" class="btn btn-ghost">Ver experiencia</a>
-          </div>
-          <ul class="hero-badges" aria-label="Datos clave">
-            <li><strong data-count="6" data-suffix="+">6+</strong> años en AWS</li>
-            <li><strong data-count="15" data-suffix="+">15+</strong> años en infraestructura</li>
-            <li><strong data-count="1.5" data-decimals="1" data-prefix="$" data-suffix="M">$1.5M</strong> en fondos AWS gestionados</li>
-          </ul>
-        </div>
-
-        <div class="hero-photo">
-          <div class="photo-frame">
-            <img src="assets/img/photo.jpg" alt="Juan Pedro González Barrios" width="800" height="800" fetchpriority="high" decoding="async" />
-          </div>
-          <span class="chip chip-a"><i class="fa-brands fa-aws"></i> Solutions Architect</span>
-          <span class="chip chip-b"><i class="fa-solid fa-wand-magic-sparkles"></i> GenAI Lead</span>
-        </div>
+      <div class="side-contact">
+        <a href="mailto:juangb@gmail.com"><i class="fa-solid fa-envelope"></i> juangb@gmail.com</a>
+        <a href="https://www.linkedin.com/in/juangonzalez-barrios" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+        <a href="#contacto" class="btn">Contactar</a>
       </div>
-    </section>
+    </aside>
 
-    <!-- ===== SOBRE MÍ ===== -->
-    <section class="section" id="sobre-mi">
-      <div class="wrap about">
-        <div>
-          <p class="kicker">Sobre mí</p>
-          <h2>Del cable de red a la <em>nube</em></h2>
+    <div class="scrim" id="scrim" aria-hidden="true"></div>
+
+    <!-- ===== CONTENIDO ===== -->
+    <main id="contenido">
+
+      <!-- PERFIL -->
+      <section class="block" id="perfil">
+        <div class="intro-mobile">
+          <img src="assets/img/photo.jpg" alt="" width="800" height="800" decoding="async" />
+          <div>
+            <p class="intro-name">Juan Pedro González Barrios</p>
+            <p class="intro-role">Senior Solutions Architect · GenAI Lead</p>
+          </div>
         </div>
-        <div class="about-text">
+
+        <p class="kicker">Perfil</p>
+        <h2 class="headline">Arquitecturas AWS que se <em>venden</em> y se <em>entregan</em></h2>
+        <p class="lede">
+          Más de <strong data-count="6" data-suffix="+">6+</strong> años especializado en AWS y más de
+          <strong data-count="15" data-suffix="+">15+</strong> en infraestructura tecnológica y liderazgo técnico.
+        </p>
+        <div class="prose">
           <p>
-            Soy Arquitecto de Soluciones AWS con más de <strong>6 años</strong> especializado en el ecosistema AWS
-            y más de <strong>15 años</strong> en infraestructura tecnológica y liderazgo técnico.
-            Mi trayectoria cubre el ciclo completo de preventa técnica, el diseño de arquitecturas empresariales
-            y el cierre de negocios de alto impacto.
-          </p>
-          <p>
-            He gestionado pipelines comerciales con ARR desde <strong>$20K USD</strong> (PoCs) hasta
-            <strong>$1.8M USD</strong> (MAP Large), y he participado en la entrega técnica de varios proyectos
-            simultáneos de hasta <strong>$7M USD</strong> de ARR.
+            Acompaño el ciclo completo de preventa técnica, el diseño de arquitecturas empresariales y el cierre
+            de negocios de alto impacto, con pipelines comerciales desde <strong>$20K USD</strong> (PoCs) hasta
+            <strong>$1.8M USD</strong> (MAP Large) y entrega técnica de proyectos de hasta
+            <strong>$7M USD</strong> de ARR.
           </p>
           <p>
             Me especializo en casos de negocio, TCO/ROI, gobernanza multi-cuenta con Control Tower y Landing Zone,
             IA generativa y grandes migraciones. También enseño: soy instructor acreditado de AWS Academy.
           </p>
         </div>
-      </div>
-    </section>
 
-    <!-- ===== IMPACTO ===== -->
-    <section class="section section-tint" id="impacto">
-      <div class="wrap">
-        <p class="kicker">Impacto</p>
-        <h2>Resultados en <em>números</em></h2>
-        <div class="stats">
-          <div class="stat"><span class="stat-n" data-count="1.5" data-decimals="1" data-prefix="$" data-suffix="M+">$1.5M+</span><span class="stat-l">USD en fondos y cofinanciamiento AWS (MAP, PoC, T2K, GenAI)</span></div>
-          <div class="stat"><span class="stat-n" data-count="7" data-prefix="$" data-suffix="M">$7M</span><span class="stat-l">USD de ARR en el proyecto más grande con entrega técnica</span></div>
-          <div class="stat"><span class="stat-n" data-count="300" data-suffix="+">300+</span><span class="stat-l">servidores migrados en un proyecto de preventa y estrategia</span></div>
-          <div class="stat"><span class="stat-n" data-count="450" data-suffix="+">450+</span><span class="stat-l">aplicaciones empresariales modernizadas (600+ evaluadas)</span></div>
-          <div class="stat"><span class="stat-n" data-count="700">700</span><span class="stat-l">servidores en un solo proyecto de migración en Centroamérica y el Caribe</span></div>
-          <div class="stat"><span class="stat-n" data-count="8" data-suffix=" meses">8 meses</span><span class="stat-l">para desplegar 300 servidores de punta a punta</span></div>
+        <div class="metrics" aria-label="Resultados">
+          <div class="metric"><span class="metric-n" data-count="1.5" data-decimals="1" data-prefix="$" data-suffix="M+">$1.5M+</span><span class="metric-l">en fondos y cofinanciamiento AWS (MAP, PoC, T2K, GenAI)</span></div>
+          <div class="metric"><span class="metric-n" data-count="7" data-prefix="$" data-suffix="M">$7M</span><span class="metric-l">de ARR en el proyecto más grande con entrega técnica</span></div>
+          <div class="metric"><span class="metric-n" data-count="300" data-suffix="+">300+</span><span class="metric-l">servidores migrados en un proyecto de preventa y estrategia</span></div>
+          <div class="metric"><span class="metric-n" data-count="450" data-suffix="+">450+</span><span class="metric-l">aplicaciones modernizadas (600+ evaluadas)</span></div>
+          <div class="metric"><span class="metric-n" data-count="700">700</span><span class="metric-l">servidores en un solo proyecto en Centroamérica y el Caribe</span></div>
+          <div class="metric"><span class="metric-n" data-count="8" data-suffix=" meses">8 meses</span><span class="metric-l">para desplegar 300 servidores de punta a punta</span></div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ===== EXPERIENCIA ===== -->
-    <section class="section" id="experiencia">
-      <div class="wrap">
+      <!-- EXPERIENCIA -->
+      <section class="block" id="experiencia">
         <p class="kicker">Experiencia</p>
-        <h2>Trayectoria <em>profesional</em></h2>
+        <h2>Trayectoria profesional</h2>
 
-        <ol class="timeline">
-
-          <li class="job">
-            <div class="job-meta">
-              <span class="job-date">Nov 2024 – Presente</span>
-              <span class="job-place">Preventa técnica · GenAI</span>
-            </div>
-            <div class="job-body">
-              <h3>Senior Solutions Architect – Pre-Sales &amp; GenAI Lead</h3>
-              <p class="job-company">ESCALA 24x7 INC.</p>
-              <ul>
-                <li><strong>Preventa y cierre técnico.</strong> Lidero la preventa técnica y la consultoría de arquitectura AWS para cuentas enterprise de los sectores bursátil, bancario, asegurador y de consumo masivo, con oportunidades desde $20K (PoCs) hasta $1.8M USD (MAP Large).</li>
-                <li><strong>Fondos AWS.</strong> Estructuré y gestioné más de $1.5M USD en fondos de cofinanciamiento (MAP Lite/Large, PoCs, GenAI y T2K), lo que acorta los ciclos de cierre y reduce la fricción económica del cliente.</li>
-                <li><strong>Migración y modernización.</strong> Dirección técnica de discovery, análisis de dependencias, business cases y TCO para migrar 300+ servidores y modernizar 450+ aplicaciones.</li>
-                <li><strong>Fundaciones y gobernanza.</strong> Diseño de fundaciones multi-cuenta con AWS Control Tower y Landing Zones, con seguridad, redes y observabilidad para entornos regulados.</li>
-                <li><strong>GenAI regional.</strong> Liderazgo técnico en iniciativas de IA generativa: casos de uso con arquitecturas RAG, agentes y modelos fundacionales integrados en procesos corporativos.</li>
-                <li><strong>Squads técnicos.</strong> Coordino squads multidisciplinarios y el handover de preventa a Delivery y Operaciones.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="job">
-            <div class="job-meta">
-              <span class="job-date">Jun 2025 – Presente</span>
-              <span class="job-place">Remoto</span>
-            </div>
-            <div class="job-body">
-              <h3>Instructor Acreditado – AWS Academy</h3>
-              <p class="job-company">EDUTEK LATAM</p>
-              <ul>
-                <li><strong>Capacitación cloud regional.</strong> Formación técnica de profesionales y estudiantes en arquitecturas, buenas prácticas y servicios fundamentales y avanzados de AWS.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="job">
-            <div class="job-meta">
-              <span class="job-date">Abr 2021 – Nov 2024</span>
-              <span class="job-place">Remoto · LATAM, Centroamérica y Caribe</span>
-            </div>
-            <div class="job-body">
-              <h3>AWS Cloud Specialist – Service Delivery (Migration &amp; Portfolio Lead)</h3>
-              <p class="job-company">ESCALA 24x7 INC.</p>
-              <ul>
-                <li><strong>Grandes migraciones.</strong> Ejecución técnica de programas AWS MAP en varios proyectos simultáneos de $2.5M, $4M y hasta $7M USD de ARR.</li>
-                <li><strong>Track de Portfolio.</strong> Análisis de dependencias, arquitectura objetivo, olas de migración (waves) y modelos TCO para carteras complejas de varias industrias.</li>
-                <li><strong>Despliegues masivos.</strong> Liderazgo técnico de proyectos de 300 servidores en 8 meses, y de 450 y hasta 700 servidores por cliente.</li>
-                <li><strong>Soporte L2 y automatización.</strong> Punto de escalamiento de nivel 2 para Operaciones y diseño de automatizaciones que redujeron los tiempos de respuesta.</li>
-                <li><strong>CCoE.</strong> Miembro del Cloud Center of Excellence regional: políticas de seguridad, arquitecturas de referencia y FinOps.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="job">
-            <div class="job-meta">
-              <span class="job-date">Oct 2020 – Mar 2021</span>
-              <span class="job-place">Remoto</span>
-            </div>
-            <div class="job-body">
-              <h3>AWS Cloud Specialist – Operations</h3>
-              <p class="job-company">ESCALA 24x7 INC.</p>
-              <ul>
-                <li><strong>Soporte avanzado.</strong> Diagnóstico y resolución de incidencias críticas multi-servicio en AWS para clientes corporativos, bajo SLAs estrictos.</li>
-                <li><strong>Automatización.</strong> Scripts para tareas rutinarias, con menos errores humanos y respuestas más rápidas.</li>
-              </ul>
-            </div>
-          </li>
-
-        </ol>
-
-        <div class="prev">
-          <h3>Trayectoria previa en infraestructura y dirección técnica</h3>
-          <div class="prev-grid">
-            <article>
-              <span class="job-date">2014 – 2019</span>
-              <h4>Director General / Consultor Senior</h4>
-              <p class="job-company">INNOVA SG C.A.</p>
-              <p>Dirección técnica y comercial en proyectos de conectividad, telecomunicaciones (ISP/WISP), virtualización de servidores, redes Cisco/Mikrotik y consultoría TI para empresas corporativas.</p>
-            </article>
-            <article>
-              <span class="job-date">2007 – 2018</span>
-              <h4>Director Técnico y Admin. de Infraestructura</h4>
-              <p class="job-company">Celtronic &amp; EDIMA C.A.</p>
-              <p>Gestión de servidores, despliegue de ERP/CRM (Odoo), enlaces inalámbricos de largo alcance y administración de redes empresariales.</p>
-            </article>
+        <article class="row">
+          <div class="row-meta">
+            <span class="row-date">Nov 2024 – Presente</span>
+            <span class="row-sub">Preventa técnica · GenAI</span>
           </div>
-        </div>
-      </div>
-    </section>
+          <div class="row-body">
+            <h3>Senior Solutions Architect – Pre-Sales &amp; GenAI Lead</h3>
+            <p class="row-company">ESCALA 24x7 INC.</p>
+            <ul class="bullets">
+              <li><strong>Preventa y cierre técnico.</strong> Lidero la preventa técnica y la consultoría de arquitectura AWS para cuentas enterprise de los sectores bursátil, bancario, asegurador y de consumo masivo, con oportunidades desde $20K (PoCs) hasta $1.8M USD (MAP Large).</li>
+              <li><strong>Fondos AWS.</strong> Estructuré y gestioné más de $1.5M USD en fondos de cofinanciamiento (MAP Lite/Large, PoCs, GenAI y T2K), lo que acorta los ciclos de cierre y reduce la fricción económica del cliente.</li>
+              <li><strong>Migración y modernización.</strong> Dirección técnica de discovery, análisis de dependencias, business cases y TCO para migrar 300+ servidores y modernizar 450+ aplicaciones.</li>
+              <li><strong>Fundaciones y gobernanza.</strong> Diseño de fundaciones multi-cuenta con AWS Control Tower y Landing Zones, con seguridad, redes y observabilidad para entornos regulados.</li>
+              <li><strong>GenAI regional.</strong> Liderazgo técnico en iniciativas de IA generativa: casos de uso con arquitecturas RAG, agentes y modelos fundacionales integrados en procesos corporativos.</li>
+              <li><strong>Squads técnicos.</strong> Coordino squads multidisciplinarios y el handover de preventa a Delivery y Operaciones.</li>
+            </ul>
+          </div>
+        </article>
 
-    <!-- ===== COMPETENCIAS ===== -->
-    <section class="section section-tint" id="competencias">
-      <div class="wrap">
+        <article class="row">
+          <div class="row-meta">
+            <span class="row-date">Jun 2025 – Presente</span>
+            <span class="row-sub">Remoto</span>
+          </div>
+          <div class="row-body">
+            <h3>Instructor Acreditado – AWS Academy</h3>
+            <p class="row-company">EDUTEK LATAM</p>
+            <ul class="bullets">
+              <li><strong>Capacitación cloud regional.</strong> Formación técnica de profesionales y estudiantes en arquitecturas, buenas prácticas y servicios fundamentales y avanzados de AWS.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="row">
+          <div class="row-meta">
+            <span class="row-date">Abr 2021 – Nov 2024</span>
+            <span class="row-sub">Remoto · LATAM, Centroamérica y Caribe</span>
+          </div>
+          <div class="row-body">
+            <h3>AWS Cloud Specialist – Service Delivery (Migration &amp; Portfolio Lead)</h3>
+            <p class="row-company">ESCALA 24x7 INC.</p>
+            <ul class="bullets">
+              <li><strong>Grandes migraciones.</strong> Ejecución técnica de programas AWS MAP en varios proyectos simultáneos de $2.5M, $4M y hasta $7M USD de ARR.</li>
+              <li><strong>Track de Portfolio.</strong> Análisis de dependencias, arquitectura objetivo, olas de migración (waves) y modelos TCO para carteras complejas de varias industrias.</li>
+              <li><strong>Despliegues masivos.</strong> Liderazgo técnico de proyectos de 300 servidores en 8 meses, y de 450 y hasta 700 servidores por cliente.</li>
+              <li><strong>Soporte L2 y automatización.</strong> Punto de escalamiento de nivel 2 para Operaciones y diseño de automatizaciones que redujeron los tiempos de respuesta.</li>
+              <li><strong>CCoE.</strong> Miembro del Cloud Center of Excellence regional: políticas de seguridad, arquitecturas de referencia y FinOps.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="row">
+          <div class="row-meta">
+            <span class="row-date">Oct 2020 – Mar 2021</span>
+            <span class="row-sub">Remoto</span>
+          </div>
+          <div class="row-body">
+            <h3>AWS Cloud Specialist – Operations</h3>
+            <p class="row-company">ESCALA 24x7 INC.</p>
+            <ul class="bullets">
+              <li><strong>Soporte avanzado.</strong> Diagnóstico y resolución de incidencias críticas multi-servicio en AWS para clientes corporativos, bajo SLAs estrictos.</li>
+              <li><strong>Automatización.</strong> Scripts para tareas rutinarias, con menos errores humanos y respuestas más rápidas.</li>
+            </ul>
+          </div>
+        </article>
+
+        <h3 class="subhead">Trayectoria previa en infraestructura y dirección técnica</h3>
+
+        <article class="row row-prev">
+          <div class="row-meta"><span class="row-date">2014 – 2019</span></div>
+          <div class="row-body">
+            <h3>Director General / Consultor Senior</h3>
+            <p class="row-company">INNOVA SG C.A.</p>
+            <p class="row-text">Dirección técnica y comercial en proyectos de conectividad, telecomunicaciones (ISP/WISP), virtualización de servidores, redes Cisco/Mikrotik y consultoría TI para empresas corporativas.</p>
+          </div>
+        </article>
+
+        <article class="row row-prev">
+          <div class="row-meta"><span class="row-date">2007 – 2018</span></div>
+          <div class="row-body">
+            <h3>Director Técnico y Admin. de Infraestructura</h3>
+            <p class="row-company">Celtronic &amp; EDIMA C.A.</p>
+            <p class="row-text">Gestión de servidores, despliegue de ERP/CRM (Odoo), enlaces inalámbricos de largo alcance y administración de redes empresariales.</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- COMPETENCIAS -->
+      <section class="block" id="competencias">
         <p class="kicker">Competencias</p>
-        <h2>Áreas y <em>stack</em></h2>
+        <h2>Áreas y stack</h2>
 
-        <div class="skills">
-          <article class="skill">
-            <h3><i class="fa-solid fa-handshake"></i> Preventa y estrategia comercial</h3>
-            <ul class="tags">
-              <li>Fondos AWS (MAP, PoC, T2K, GenAI)</li><li>TCO / FinOps</li><li>Business cases</li><li>Negociación con C-Levels</li><li>Liderazgo de squads</li>
-            </ul>
-          </article>
-          <article class="skill">
-            <h3><i class="fa-solid fa-cloud-arrow-up"></i> Migración cloud</h3>
-            <ul class="tags">
-              <li>MAP Assess / Mobilize / Migrate</li><li>Portfolio discovery</li><li>Análisis de dependencias</li><li>Estrategias 7Rs</li><li>Olas de migración</li><li>Multicliente y multiproyecto</li>
-            </ul>
-          </article>
-          <article class="skill">
-            <h3><i class="fa-solid fa-landmark"></i> Arquitectura y gobernanza</h3>
-            <ul class="tags">
-              <li>AWS Organizations</li><li>Control Tower</li><li>Landing Zones</li><li>Transit Gateway</li><li>Direct Connect</li><li>Seguridad y observabilidad</li><li>Alta disponibilidad</li>
-            </ul>
-          </article>
-          <article class="skill">
-            <h3><i class="fa-solid fa-microchip"></i> Modernización y GenAI</h3>
-            <ul class="tags">
-              <li>IA generativa</li><li>Arquitecturas RAG</li><li>Modelos fundacionales</li><li>Agentes de IA</li><li>ECS / EKS</li><li>Serverless</li><li>Terraform</li><li>CloudFormation</li>
-            </ul>
-          </article>
+        <div class="skill-row">
+          <h3>Preventa y estrategia comercial</h3>
+          <ul class="tags"><li>Fondos AWS (MAP, PoC, T2K, GenAI)</li><li>TCO / FinOps</li><li>Business cases</li><li>Negociación con C-Levels</li><li>Liderazgo de squads</li></ul>
         </div>
-      </div>
-    </section>
+        <div class="skill-row">
+          <h3>Migración cloud</h3>
+          <ul class="tags"><li>MAP Assess / Mobilize / Migrate</li><li>Portfolio discovery</li><li>Análisis de dependencias</li><li>Estrategias 7Rs</li><li>Olas de migración</li><li>Multicliente y multiproyecto</li></ul>
+        </div>
+        <div class="skill-row">
+          <h3>Arquitectura y gobernanza</h3>
+          <ul class="tags"><li>AWS Organizations</li><li>Control Tower</li><li>Landing Zones</li><li>Transit Gateway</li><li>Direct Connect</li><li>Seguridad y observabilidad</li><li>Alta disponibilidad</li></ul>
+        </div>
+        <div class="skill-row">
+          <h3>Modernización y GenAI</h3>
+          <ul class="tags"><li>IA generativa</li><li>Arquitecturas RAG</li><li>Modelos fundacionales</li><li>Agentes de IA</li><li>ECS / EKS</li><li>Serverless</li><li>Terraform</li><li>CloudFormation</li></ul>
+        </div>
+      </section>
 
-    <!-- ===== CERTIFICACIONES ===== -->
-    <section class="section" id="certificaciones">
-      <div class="wrap">
+      <!-- CERTIFICACIONES -->
+      <section class="block" id="certificaciones">
         <p class="kicker">Formación</p>
-        <h2>Certificaciones y <em>educación</em></h2>
+        <h2>Certificaciones y educación</h2>
 
-        <div class="certs">
-          <div class="cert"><i class="fa-solid fa-chalkboard-user"></i><div><span class="cert-issuer">AWS</span><h3>AWS Academy Educator</h3></div></div>
-          <div class="cert"><i class="fa-solid fa-medal"></i><div><span class="cert-issuer">AWS Black Belt</span><h3>Migration &amp; Observability</h3></div></div>
-          <div class="cert"><i class="fa-solid fa-wand-magic-sparkles"></i><div><span class="cert-issuer">AWS Partner</span><h3>Generative AI Sales &amp; Essentials</h3></div></div>
-          <div class="cert"><i class="fa-solid fa-coins"></i><div><span class="cert-issuer">AWS Partner</span><h3>Migration Sales &amp; Cloud Economics</h3></div></div>
-          <div class="cert"><i class="fa-solid fa-bullseye"></i><div><span class="cert-issuer">Bootcamp</span><h3>Cloud Sales Bootcamp – Power Inside Out</h3></div></div>
-        </div>
+        <ul class="cert-list">
+          <li class="cert-row"><span class="cert-issuer">AWS</span><span class="cert-title">AWS Academy Educator</span></li>
+          <li class="cert-row"><span class="cert-issuer">AWS Black Belt</span><span class="cert-title">Migration &amp; Observability</span></li>
+          <li class="cert-row"><span class="cert-issuer">AWS Partner</span><span class="cert-title">Generative AI Sales &amp; Essentials</span></li>
+          <li class="cert-row"><span class="cert-issuer">AWS Partner</span><span class="cert-title">Migration Sales &amp; Cloud Economics</span></li>
+          <li class="cert-row"><span class="cert-issuer">Bootcamp</span><span class="cert-title">Cloud Sales Bootcamp – Power Inside Out</span></li>
+          <li class="cert-row cert-edu"><span class="cert-issuer">Educación</span><span class="cert-title">Ingeniería en Informática <small>· Instituto Universitario Tecnológico de Ejido</small></span></li>
+        </ul>
+      </section>
 
-        <div class="edu">
-          <i class="fa-solid fa-graduation-cap"></i>
-          <div>
-            <h3>Ingeniería en Informática</h3>
-            <p>Instituto Universitario Tecnológico de Ejido</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== CONTACTO ===== -->
-    <section class="section contact" id="contacto">
-      <div class="wrap">
+      <!-- CONTACTO -->
+      <section class="block" id="contacto">
         <p class="kicker">Contacto</p>
         <h2>¿Planeas tu próxima <em>migración</em>?</h2>
-        <p class="contact-lead">Cuéntame tu caso. Reviso arquitectura, costos y estrategia de migración o de GenAI.</p>
-        <div class="contact-cards">
-          <a class="contact-card" href="https://www.linkedin.com/in/juan-gonzalez-barrios" target="_blank" rel="noopener noreferrer">
-            <i class="fa-brands fa-linkedin-in"></i>
-            <span><small>LinkedIn</small>juan-gonzalez-barrios</span>
-            <i class="fa-solid fa-arrow-right arrow"></i>
+        <p class="lede">Cuéntame tu caso. Reviso arquitectura, costos y estrategia de migración o de GenAI.</p>
+
+        <div class="contact-list">
+          <a class="contact-row" href="mailto:juangb@gmail.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">juangb@gmail.com</span>
+            <i class="fa-solid fa-arrow-right"></i>
           </a>
-          <a class="contact-card" href="mailto:juangb@gmail.com">
-            <i class="fa-solid fa-envelope"></i>
-            <span><small>Email</small>juangb@gmail.com</span>
-            <i class="fa-solid fa-arrow-right arrow"></i>
+          <a class="contact-row" href="https://www.linkedin.com/in/juangonzalez-barrios" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">juangonzalez-barrios</span>
+            <i class="fa-solid fa-arrow-right"></i>
           </a>
         </div>
-      </div>
-    </section>
+      </section>
 
-  </main>
+      <footer class="footer">
+        <p>© 2026 Juan Pedro González Barrios</p>
+      </footer>
 
-  <footer class="footer">
-    <div class="wrap footer-inner">
-      <p>© 2026 Juan Pedro González Barrios</p>
-      <div class="footer-links">
-        <a href="https://www.linkedin.com/in/juan-gonzalez-barrios" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="mailto:juangb@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-      </div>
-    </div>
-  </footer>
+    </main>
+  </div>
 
   <button class="to-top" id="to-top" aria-label="Volver arriba"><i class="fa-solid fa-chevron-up"></i></button>
 
