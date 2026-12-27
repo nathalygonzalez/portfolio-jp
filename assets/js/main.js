@@ -2,12 +2,14 @@
 const $ = (id) => document.getElementById(id);
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Barra de progreso de lectura y botón "volver arriba"
+// Navbar, barra de progreso y botón "volver arriba"
+const nav = $('nav');
 const progress = $('progress');
 const toTop = $('to-top');
 function onScroll() {
   const max = document.documentElement.scrollHeight - window.innerHeight;
   progress.style.transform = `scaleX(${max > 0 ? Math.min(window.scrollY / max, 1) : 0})`;
+  nav.classList.toggle('scrolled', window.scrollY > 20);
   toTop.classList.toggle('visible', window.scrollY > 500);
 }
 window.addEventListener('scroll', onScroll, { passive: true });
@@ -17,30 +19,29 @@ toTop.addEventListener('click', () => {
   window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
 });
 
-// Menú lateral en móvil (cajón)
+// Menú móvil
 const burger = $('burger');
-const side = $('side');
-const scrim = $('scrim');
-function setMenu(open) {
-  side.classList.toggle('open', open);
-  scrim.classList.toggle('open', open);
-  burger.classList.toggle('open', open);
-  burger.setAttribute('aria-expanded', String(open));
-  document.body.classList.toggle('no-scroll', open);
+const links = $('nav-links');
+function closeMenu() {
+  burger.classList.remove('open');
+  links.classList.remove('open');
+  burger.setAttribute('aria-expanded', 'false');
 }
-burger.addEventListener('click', () => setMenu(!side.classList.contains('open')));
-scrim.addEventListener('click', () => setMenu(false));
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
-side.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+burger.addEventListener('click', () => {
+  const open = burger.classList.toggle('open');
+  links.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', String(open));
+});
+links.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMenu));
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
 
-// Enlace activo del menú según la sección visible
-const navLinks = document.querySelectorAll('#side-nav a');
+// Enlace activo según la sección visible
 const spy = new IntersectionObserver((entries) => {
   entries.forEach((e) => {
-    if (!e.isIntersecting) return;
-    navLinks.forEach((l) => l.classList.toggle('active', l.getAttribute('href') === `#${e.target.id}`));
+    const link = links.querySelector(`a[href="#${e.target.id}"]`);
+    if (link && !link.classList.contains('pill')) link.classList.toggle('active', e.isIntersecting);
   });
-}, { rootMargin: '-35% 0px -60% 0px' });
+}, { rootMargin: '-40% 0px -55% 0px' });
 document.querySelectorAll('main section[id]').forEach((s) => spy.observe(s));
 
 // Contadores animados. El valor final ya está en el HTML,
@@ -75,7 +76,7 @@ if (!reduceMotion) {
   document.querySelectorAll('[data-count]').forEach((c) => countObs.observe(c));
 
   // Aparición al hacer scroll. El estado oculto lo pone JS: si el script falla, el contenido se ve igual.
-  const items = document.querySelectorAll('.metric, .row, .skill-row, .cert-row, .contact-row, .subhead');
+  const items = document.querySelectorAll('.case, .step, .diagram, .stat, .skill, .tl-item, .cert, .end');
   const reveal = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
       if (!e.isIntersecting) return;
